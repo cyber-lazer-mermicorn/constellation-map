@@ -1,4 +1,4 @@
-version: "0.2.1"
+version: "0.2.2"
 updated: "2026-08-31"
 nodes:
   - id: grove
@@ -40,7 +40,7 @@ nodes:
     role: Control plane dashboard — GitHub · Linear · Supabase · Vercel · HF · Context7 · Stytch · Neon · Postman
     capability: [control_plane, integrations]
     url: https://github.com/cyber-lazer-mermicorn/command-board
-    next: Wire live status from Grove + map NEXT
+    next: Harden health soft-fail; Stytch when ready
   - id: tower
     name: tower-of-babel
     kind: skill_surface
@@ -97,14 +97,6 @@ nodes:
     capability: [visual_system, brand_assets]
     url: https://github.com/cyber-lazer-mermicorn/mermicorn-graphic-ai
     next: Align Drop 001 + listing assets
-  - id: token_saver
-    name: mermicorn-token-saver
-    kind: engine
-    visibility: public
-    role: Prompt packs, context compression, handoffs, token budgets
-    capability: [efficiency, handoffs]
-    url: https://github.com/cyber-lazer-mermicorn/mermicorn-token-saver
-    next: Wire budgets into operator modules
   - id: mega_boot
     name: mermicorn-mega-boot
     kind: engine
@@ -399,6 +391,7 @@ nodes:
     visibility: private
     role: Private governed operations dashboard and provider integrations
     capability: [ops, providers]
+    url: null
     next: No public URL; do not expose in public maps as reachable
   - id: rental_engine
     name: cherry-rental-engine
@@ -406,6 +399,7 @@ nodes:
     visibility: private
     role: Host-scoped short-term rental booking, iCal, Stripe, calendar
     capability: [rental, booking]
+    url: null
     next: Keep private until product surface is intentional
   - id: remediation_archive
     name: portfolio-remediation-archive
@@ -413,4 +407,5 @@ nodes:
     visibility: private
     role: Durable remediation, production rollout, and validation records
     capability: [remediation, validation_records]
+    url: null
     next: Private evidence only; no public leakage

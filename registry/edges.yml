@@ -1,4 +1,4 @@
-version: "0.2.0"
+version: "0.2.2"
 edges:
   - {from: profile, to: grove, relation: navigates_to, note: "Public entry → canonical registry"}
   - {from: profile, to: constellation_map, relation: navigates_to, note: "Map + skill connector"}
@@ -25,8 +25,6 @@ edges:
   - {from: rift, to: graphic, relation: consumes, note: "Content visuals"}
   - {from: chance, to: graphic, relation: consumes, note: "Responsible UX visuals"}
   - {from: graphic, to: commerce, relation: supplies_assets, note: "Shared listing/brand assets"}
-  - {from: token_saver, to: operator, relation: optimizes, note: "Token budgets + handoffs"}
-  - {from: token_saver, to: agent_orch, relation: optimizes, note: "Context compression"}
   - {from: mega_boot, to: grove, relation: scaffolds_compliant, note: "Federation-compliant bootstrap"}
   - {from: client, to: commerce, relation: integrates, note: "Client → commerce"}
   - {from: client, to: command_board, relation: surfaces_in, note: "Platform client in control plane"}
@@ -67,3 +65,6 @@ edges:
   - {from: memory, to: constellation_map, relation: informs_private, note: "Continuity only; no public leakage"}
   - {from: private_ops, to: commerce, relation: feeds_leads_private, note: "Leads stay private; public code is patterns only"}
   - {from: private_ops, to: job_helix, relation: feeds_applications_private, note: "Application records private"}
+  - {from: control_plane_private, to: command_board, relation: complements_private, note: "Private ops plane; public board is status surface"}
+  - {from: rental_engine, to: commerce, relation: packages_through_private, note: "Booking patterns stay private until intentional surface"}
+  - {from: remediation_archive, to: portfolio, relation: records_private, note: "Remediation evidence private"}

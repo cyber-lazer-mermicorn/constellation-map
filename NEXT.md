@@ -1,16 +1,16 @@
 # Next actions
 
 ## Done
-- [x] Tower harden + VERIFY
-- [x] constellation-map seed (49 nodes / 67 edges)
+- [x] Tower harden + VERIFY (re-green 2026-08-31)
+- [x] constellation-map seed + private nodes (control-plane, rental-engine, remediation-archive)
+- [x] Drop phantom token-saver from map (404)
 - [x] Grove STATUS + README accuracy pass (2026-08-31)
-- [x] command-board STATUS honesty pass (2026-08-31)
+- [x] command-board: dashboard gate + live constellation + deployments panels
 
 ## Now
-- [ ] Map nodes ↔ full GitHub inventory (add control-plane, rental-engine, remediation-archive as private)
 - [ ] Operator modules → Tower floors table
 - [ ] Portfolio feature Tower + top showcases
-- [ ] command-board: one panel live end-to-end (constellation or deployments)
+- [ ] command-board: harden `/api/health` soft-fail; Stytch when ready
 
 ## Next
 - [ ] Drop 001 → graphic + commerce package
