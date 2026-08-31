@@ -1,5 +1,5 @@
-version: "0.2.0"
-updated: "2026-08-12"
+version: "0.2.1"
+updated: "2026-08-31"
 nodes:
   - id: grove
     name: mermicorn-grove
@@ -393,3 +393,24 @@ nodes:
     capability: [ops_records]
     url: null
     next: No secrets; private only
+  - id: control_plane_private
+    name: mermicorn-control-plane
+    kind: control_plane
+    visibility: private
+    role: Private governed operations dashboard and provider integrations
+    capability: [ops, providers]
+    next: No public URL; do not expose in public maps as reachable
+  - id: rental_engine
+    name: cherry-rental-engine
+    kind: vertical
+    visibility: private
+    role: Host-scoped short-term rental booking, iCal, Stripe, calendar
+    capability: [rental, booking]
+    next: Keep private until product surface is intentional
+  - id: remediation_archive
+    name: portfolio-remediation-archive
+    kind: ops
+    visibility: private
+    role: Durable remediation, production rollout, and validation records
+    capability: [remediation, validation_records]
+    next: Private evidence only; no public leakage
