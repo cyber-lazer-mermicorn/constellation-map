@@ -1,29 +1,21 @@
 # Constellation Last Sync
 
-_Last sync: 2026-08-29 — automated by Perplexity agent_
+_Last sync: 2026-08-31_
 
-## Changes reflected in this sync
+## Changes reflected
 
-### Tower of Babel — fully hardened
-- Machine layer live: `capabilities.json`, `promotion_authority.json`, `target-contract.json`, `excellence-state.json`
-- Governance docs live: `ARCHITECTURE_LAW.md`, `BRANCH_POLICY.md`, `NERVOUS_SYSTEM.md`
-- Scripts live: `validate_nervous_system.py`, `mastermind_sidecar.py`, `run_integrity_proof.py`
-- CI pipeline live: `.buildkite/pipeline.yml` (7-step: validate → generate → build → test → receipt → nervous-system → integrity)
-- 8/9 excellence gates PASS; `CANONICAL_POSITION_RESOLVED` PENDING (GlacierEQ estate link)
+### Docs accuracy pass (this session)
+- **mermicorn-grove**: STATUS + README — ~46 public / ~51 total ranges; removed non-existent token-saver claim; private surfaces explicit; command-board + tower linked
+- **command-board**: STATUS — real App Router, health/webhook/deployments/cron/agent routes documented; foundation checkboxes honest
+- **constellation-map**: STATUS / NEXT / LAST_SYNC updated to match
 
-### Showcase cluster — crystallized (7 repos)
-- README differentiated: each repo has distinct proof statement, pattern table, run commands, evidence, honest scope
-- Dependabot grouped: security-first, SDK group, framework group, tooling patches, max 3 open PRs
-- .gitignore hardened: `node_modules/`, `.env`, build artifacts excluded across all 7
-
-### Repos touched in this session
-`tower-of-babel` · `langchain-showcase` · `openai-showcase` · `anthropic-showcase` ·
-`groq-showcase` · `stripe-showcase` · `supabase-showcase` · `vercel-showcase` ·
-`mermicorn-grove` · `constellation-map` · `command-board`
+### Prior (2026-08-29)
+- Tower of Babel hardened (machine layer, gates, CI)
+- Showcase cluster crystallized (7 repos)
 
 ## Open items
 
-- [ ] `CANONICAL_POSITION_RESOLVED` — connect GlacierEQ estate role
-- [ ] Merge 3 open Dependabot PRs on `langchain-showcase` after CI passes
-- [ ] AI infra cluster (18 TypeScript repos) — README differentiation pending
-- [ ] `node_modules` physically present in `langchain-showcase` tree — needs `git rm -r --cached node_modules` run locally
+- [ ] `CANONICAL_POSITION_RESOLVED` — GlacierEQ estate role
+- [ ] Map inventory vs full owner repo list (private + infra wave)
+- [ ] AI infra cluster README differentiation (optional; code first)
+- [ ] command-board auth + one live panel
