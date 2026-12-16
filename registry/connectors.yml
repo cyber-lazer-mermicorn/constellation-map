@@ -1,5 +1,5 @@
 version: "1.0.0"
-updated: "2026-08-22"
+updated: "2026-12-16"
 owner: cyber-lazer-mermicorn
 
 # Live operator connectors (Grok MCP) + product runtime connectors
@@ -86,6 +86,14 @@ connectors:
     url: https://lhffbarbrjmxdbdvlqnn.supabase.co
     next: "Ensure service role on Vercel; regenerate types after migrations"
 
+  - id: supabase_mermicorn
+    kind: product
+    status: ready_schema
+    quality: high_schema
+    function: "Mermicorn project DB — ypcdwpccfcwmnbbjlsuk; product records, leads, campaigns"
+    url: https://ypcdwpccfcwmnbbjlsuk.supabase.co
+    next: "Point Mermicorn apps at this project; keep rental on lhffbarbrjmxdbdvlqnn"
+
   - id: ical
     kind: product
     status: ready_code
@@ -114,6 +122,28 @@ connectors:
     quality: medium
     function: "TTS for demos / accessibility"
     next: "Optional portfolio audio intros"
+
+  - id: stytch
+    kind: operator_and_product
+    status: ready_test_env
+    quality: high_test_env
+    function: "Auth — project my-first-project-fhlq, env test-qvvs, workspace workspace-prod-f49aa72b-48d8-4e5c-b2c5-5df3295b71d7"
+    domain: https://chip-wheel-2077.customers.stytch.dev
+    next: "Promote test env → production when the project graduates; keep test keys out of prod"
+
+  - id: box
+    kind: operator
+    status: ready
+    quality: medium
+    function: "File storage — server grknos7rzumie4vzug0f93d6l7nqs7gj; dev token held in vault"
+    next: "Use for artifact handoff; never commit tokens"
+
+  - id: google_oauth
+    kind: operator
+    status: ready
+    quality: medium
+    function: "OAuth web client 172365864927-trbrnimaebq9ch5cgds9miccr8h4siir.apps.googleusercontent.com (enabled, created 2026-09-27)"
+    next: "Keep client secret in vault; rotate if exposed"
 
 quality_bar:
   ready: "Live probe succeeds; secrets in env not repo; public URLs documented"
